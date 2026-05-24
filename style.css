@@ -1,0 +1,30 @@
+.imm{
+margin:10% 25% 0% 10%;
+box-sizing: border-box;
+text-align: center
+
+  
+}
+#push{
+   
+
+margin-bottom: 10%;
+margin-top: -4px;
+
+}
+.button{
+    background: linear-gradient(to right, orange,yellow,green);
+    height: 56px;
+ width: 340px;
+ border: solid;
+
+
+
+
+ 
+}
+#img{
+    height: auto;
+    width: 340px ;
+
+}
